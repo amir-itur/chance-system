@@ -1,11 +1,11 @@
 {
   "ok": false,
   "message": "Scrape failed: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.pais.co.il/chance/archive.aspx\", waiting until \"load\"\n",
-  "checked_at": "2026-12-17T22:39:32.401001+00:00",
+  "checked_at": "2026-12-18T11:56:04.101490+00:00",
   "extra": {
     "log": [
-      "[2026-12-17T22:39:01.908333+00:00] opening https://www.pais.co.il/chance/archive.aspx",
-      "[2026-12-17T22:39:32.400984+00:00] FAILED with exception: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.pais.co.il/chance/archive.aspx\", waiting until \"load\"\n"
+      "[2026-12-18T11:55:33.763994+00:00] opening https://www.pais.co.il/chance/archive.aspx",
+      "[2026-12-18T11:56:04.101471+00:00] FAILED with exception: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.pais.co.il/chance/archive.aspx\", waiting until \"load\"\n"
     ]
   }
 }
